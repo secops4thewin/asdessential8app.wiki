@@ -61,6 +61,7 @@ This app needs to be deployed to the following locations:
 2. Restart Splunk Enterprise
 
 **Distributed Deployment**
+
 | **App Name** | **Indexer** | **Search Head** | **Heavy Forwarder** | **Universal Forwarder** |
 | --- | --- | --- | --- | --- |
 | TA-Applocker | X | X | X | X |
