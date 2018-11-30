@@ -26,6 +26,8 @@ All add-ons are supported in a single-instance Splunk Enterprise deployment.
 6. Verify that the add-on appears in the list of apps and add-ons. You can also find it on the server at $SPLUNK\_HOME/etc/apps/\&lt;Name\_of\_add-on\&gt;.
 
 **Distributed Instance**
+
+
 For an overview on how to install an add-on or app in a distributed environment please see the following link.  
 [link](https://docs.splunk.com/Documentation/AddOns/released/Overview/Distributedinstall)
 
@@ -61,6 +63,7 @@ This app needs to be deployed to the following locations:
 2. Restart Splunk Enterprise
 
 **Distributed Deployment**
+
 
 | **App Name** | **Indexer** | **Search Head** | **Heavy Forwarder** | **Universal Forwarder** |
 | --- | --- | --- | --- | --- |
