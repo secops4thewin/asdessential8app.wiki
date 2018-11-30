@@ -79,18 +79,17 @@ Now repeat this same question for each of your technologies :).  Don&#39;t stres
 **Windows**
 
 It as simple as adding the following configuration to your inputs across your hosts, the most effective way to do this in Splunk is to use a deployment server.   **Please note:** The index name that is specified below is an example and should be updated accordingly.
-
+```
   \[WinEventLog://Security\]
   disabled = 0
   index = winevt\_security
-
+```
 **Linux**
 To be added later…
 
+Fs\_notification - To be added later
 
-
-Fs\_notification - find
-
+```
 \[monitor:///var/log\]
 index=linux\_log
 disabled = 0
@@ -98,3 +97,4 @@ disabled = 0
 \[monitor:///var/adm\]
 index=linux\_log
 disabled = 0
+```
