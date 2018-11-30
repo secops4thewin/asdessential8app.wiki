@@ -19,7 +19,7 @@ hive = \\REGISTRY\\USER\\\\S\-1\-5\-21\-.+?\\Software\\Microsoft\\Office\\1[4-6]
 
 proc = .\*
 type = set|create|delete|rename
-index = windows\_reg\_key
+index = windows_reg_key
 
 [WinRegMon://vba\_warnings]
 disabled = 0
@@ -27,7 +27,7 @@ baseline = 1
 hive = \\REGISTRY\\USER\\\\S\-1\-5\-21\-.+?\\Software\\Microsoft\\Office\\1[4-6].0\\(Access|Excel|Word|Outlook|PowerPoint|Publisher)\\Security\\.\*
 proc = .\*
 type = set|create|delete|rename
-index = windows\_reg\_key
+index = windows_reg_key
 ```
 **Lookup**
 
