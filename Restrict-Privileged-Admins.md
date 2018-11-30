@@ -90,11 +90,11 @@ To be added later…
 Fs\_notification - To be added later
 
 ```
-\[monitor:///var/log\]
-index=linux\_log
+[monitor:///var/log]
+index=linux_log
 disabled = 0
 
-\[monitor:///var/adm\]
-index=linux\_log
+[monitor:///var/adm]
+index=linux_log
 disabled = 0
 ```
