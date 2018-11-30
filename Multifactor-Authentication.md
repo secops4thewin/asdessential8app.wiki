@@ -1,4 +1,4 @@
-## Multi-factor Authentication**
+## Multi-factor Authentication
 Multi-factor authentication needs to be reported on all systems including for VPNs, RDP, SSH and other remote access solutions, and for all users when they perform a privileged action or access an important (sensitive/high-availability) data repository.
 
 **Data Required**
