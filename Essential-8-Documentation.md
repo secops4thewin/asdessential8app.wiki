@@ -30,6 +30,7 @@ For an overview on how to install an add-on or app in a distributed environment 
 [link](https://docs.splunk.com/Documentation/AddOns/released/Overview/Distributedinstall)
 
 **Where to install these add-ons**
+
 | **App Name** | **Indexer** | **Search Head** | **Heavy Forwarder** | **Universal Forwarder** |
 | --- | --- | --- | --- | --- |
 | Essential 8 Add-On For Splunk | X | X | X |   |
