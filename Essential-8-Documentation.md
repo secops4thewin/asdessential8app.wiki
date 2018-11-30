@@ -116,7 +116,7 @@ It as simple as adding the following configuration to your inputs across your ho
 disabled = 0
 sourcetype = WindowsUpdateLog
 
-# Example index name replace with your correct index
+**Example index name replace with your correct index**
 
 index = windowsupdate
 
@@ -124,14 +124,14 @@ index = windowsupdate
 
 Similarly to Windows, Splunk has made it easy to monitor for updates in \*nix environments.  Add the following configuration to your inputs across your hosts, the most effective way to do this in Splunk is to use a Deployment Server.   **Please note:** The index name that is specified below is an example and should be updated accordingly.
 
-# Currently only supports Linux, OSX.
+**Currently only supports Linux, OSX.**
 
-# May require Splunk forwarder to run as root on some platforms.
+**May require Splunk forwarder to run as root on some platforms.**
 
 \[script://./bin/update.sh\]
 disabled = 0
 
-# Example index name replace with your correct index
+**Example index name replace with your correct index**
 
 index = os
 interval = 86400
