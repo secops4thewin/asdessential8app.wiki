@@ -22,7 +22,7 @@ All add-ons are supported in a single-instance Splunk Enterprise deployment.
 3. Click **Install app from file**.
 4. Locate the downloaded file and click **Upload**.
 5. If Splunk Enterprise prompts you to restart, do so.
-6. Verify that the add-on appears in the list of apps and add-ons. You can also find it on the server at $SPLUNK\_HOME/etc/apps/\&lt;Name\_of\_add-on\&gt;.
+6. Verify that the add-on appears in the list of apps and add-ons. You can also find it on the server at $SPLUNK\_HOME/etc/apps/<name_of_addon>
 
 **Distributed Instance**
 
