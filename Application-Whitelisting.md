@@ -51,5 +51,6 @@ When collecting application whitelisting data it is important to collect allows,
 - Change the app selection to &#39;Essential 8 Add-On for Splunk&#39;
 - Select the appwhitelisting\_index stanza
 - Replace the double quotes for the index name that stores the Application Whitelisting data like below
+```(index=appwhitelisting)```
 
 Click &#39;Pivot&#39; then  &#39;Application Whitelisting&#39; to see the count increase as data is being indexed.  Most of what you need for application whitelisting reporting is now setup.
